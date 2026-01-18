@@ -1,0 +1,9 @@
+{
+  "name": "AeroAbantu - Emergency Response",
+  "description": "High-visibility emergency response application with SOS signaling, live tracking, and voice activation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
